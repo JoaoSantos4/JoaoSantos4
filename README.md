@@ -1,6 +1,6 @@
-﻿<div align="center">
+<div align="center">
 
-# JoÃ£o Paulo Santos
+# João Paulo Santos
 
 <img src="./assets/wallpaper.jpg" alt="Wallpaper" width="100%" />
 
@@ -12,7 +12,7 @@
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=JoaoSantos4&style=for-the-badge&color=58A6FF" alt="VisualizaÃ§Ãµes do perfil" />
+<img src="https://komarev.com/ghpvc/?username=JoaoSantos4&style=for-the-badge&color=58A6FF" alt="Visualizações do perfil" />
 
 </div>
 
@@ -20,11 +20,11 @@
 
 ## Sobre mim
 
-Estudo programaÃ§Ã£o hÃ¡ cerca de dois anos e gosto de aprender colocando a mÃ£o na massa.
+Estudo programação há cerca de dois anos e gosto de aprender colocando a mão na massa.
 
-No trabalho, mexo bastante com redes: configuraÃ§Ã£o de **MikroTik**, switches, **The Dude**, **Veeam**, servidores e vÃ¡rios outros equipamentos. No cÃ³digo, jÃ¡ criei aplicaÃ§Ãµes desktop e atualmente estou estudando desenvolvimento de aplicativos para **Android e iOS**.
+No trabalho, mexo bastante com redes: configuração de **MikroTik**, switches, **The Dude**, **Veeam**, servidores e vários outros equipamentos. No código, já criei aplicações desktop e atualmente estou estudando desenvolvimento de aplicativos para **Android e iOS**.
 
-Sou formado em **AnÃ¡lise e Desenvolvimento de Sistemas** e decidi seguir na Ã¡rea de criaÃ§Ã£o de aplicativos. Estou sempre comeÃ§ando algum projeto novo, testando tecnologias e tentando entender melhor como as coisas funcionam.
+Sou formado em **Análise e Desenvolvimento de Sistemas** e decidi seguir na área de criação de aplicativos. Estou sempre começando algum projeto novo, testando tecnologias e tentando entender melhor como as coisas funcionam.
 
 Fora da tecnologia, curto animes e provavelmente estou jogando algum jogo competitivo.
 
@@ -69,27 +69,27 @@ Fora da tecnologia, curto animes e provavelmente estou jogando algum jogo compet
 
 ```text
 Swift e desenvolvimento iOS
-Arquitetura e organizaÃ§Ã£o de aplicativos Flutter
-APIs, backend e integraÃ§Ãµes com inteligÃªncia artificial
-Git, GitHub e boas prÃ¡ticas de desenvolvimento
+Arquitetura e organização de aplicativos Flutter
+APIs, backend e integrações com inteligência artificial
+Git, GitHub e boas práticas de desenvolvimento
 ```
 
 ---
 
 <div align="center">
 
-## EstatÃ­sticas
+## Estatísticas
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=JoaoSantos4&show_icons=true&theme=github_dark&title_color=58A6FF&icon_color=58A6FF&border_color=30363D" alt="EstatÃ­sticas do GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=JoaoSantos4&show_icons=true&theme=github_dark&title_color=58A6FF&icon_color=58A6FF&border_color=30363D" alt="Estatísticas do GitHub" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoSantos4&layout=compact&theme=github_dark&title_color=58A6FF&border_color=30363D" alt="Linguagens mais usadas" />
 
 <br><br>
 
-<img src="https://streak-stats.demolab.com?user=JoaoSantos4&theme=github-dark-blue&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="SequÃªncia de contribuiÃ§Ãµes" />
+<img src="https://streak-stats.demolab.com?user=JoaoSantos4&theme=github-dark-blue&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="Sequência de contribuições" />
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JoaoSantos4&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" alt="GrÃ¡fico de atividade" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=JoaoSantos4&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" alt="Gráfico de atividade" />
 
 </div>
 
@@ -98,5 +98,3 @@ Git, GitHub e boas prÃ¡ticas de desenvolvimento
 <p align="center">
   <i>Construindo, testando e aprendendo um projeto de cada vez.</i>
 </p>
-
-
