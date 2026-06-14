@@ -1,6 +1,6 @@
-<div align="center">
+﻿<div align="center">
 
-# João Paulo Santos
+# JoÃ£o Paulo Santos
 
 <img src="https://external-preview.redd.it/your-lie-in-april-2171-1220-v0-Itv2g2cnTrHdpezjd2ZcG1iHz3Xulefr2NL9MTmIgqw.jpeg?width=1080&amp;crop=smart&amp;auto=webp&amp;s=c02ea8942f5d1f3785200c3a314601f7fa10fb87" alt="Your Lie in April" width="100%" />
 
@@ -12,7 +12,7 @@
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=JoaoSantos4&style=for-the-badge&color=58A6FF" alt="Visualizações do perfil" />
+<img src="https://komarev.com/ghpvc/?username=JoaoSantos4&style=for-the-badge&color=58A6FF" alt="VisualizaÃ§Ãµes do perfil" />
 
 </div>
 
@@ -20,11 +20,11 @@
 
 ## Sobre mim
 
-Estudo programação há cerca de dois anos e gosto de aprender colocando a mão na massa.
+Estudo programaÃ§Ã£o hÃ¡ cerca de dois anos e gosto de aprender colocando a mÃ£o na massa.
 
-No trabalho, mexo bastante com redes: configuração de **MikroTik**, switches, **The Dude**, **Veeam**, servidores e vários outros equipamentos. No código, já criei aplicações desktop e atualmente estou estudando desenvolvimento de aplicativos para **Android e iOS**.
+No trabalho, mexo bastante com redes: configuraÃ§Ã£o de **MikroTik**, switches, **The Dude**, **Veeam**, servidores e vÃ¡rios outros equipamentos. No cÃ³digo, jÃ¡ criei aplicaÃ§Ãµes desktop e atualmente estou estudando desenvolvimento de aplicativos para **Android e iOS**.
 
-Sou formado em **Análise e Desenvolvimento de Sistemas** e decidi seguir na área de criação de aplicativos. Estou sempre começando algum projeto novo, testando tecnologias e tentando entender melhor como as coisas funcionam.
+Sou formado em **AnÃ¡lise e Desenvolvimento de Sistemas** e decidi seguir na Ã¡rea de criaÃ§Ã£o de aplicativos. Estou sempre comeÃ§ando algum projeto novo, testando tecnologias e tentando entender melhor como as coisas funcionam.
 
 Fora da tecnologia, curto animes e provavelmente estou jogando algum jogo competitivo.
 
@@ -39,7 +39,7 @@ Fora da tecnologia, curto animes e provavelmente estou jogando algum jogo compet
 ![Flutter](https://img.shields.io/badge/Flutter-000000?style=for-the-badge&logo=flutter&logoColor=58A6FF)
 ![Dart](https://img.shields.io/badge/Dart-000000?style=for-the-badge&logo=dart&logoColor=58A6FF)
 ![Android](https://img.shields.io/badge/Android-000000?style=for-the-badge&logo=android&logoColor=58A6FF)
-![Swift](https://img.shields.io/badge/Swift-Aprendendo-000000?style=for-the-badge&logo=swift&logoColor=58A6FF)
+![Swift](https://img.shields.io/badge/Swift-000000?style=for-the-badge&logo=swift&logoColor=58A6FF)
 
 ### Web e Backend
 
@@ -69,27 +69,27 @@ Fora da tecnologia, curto animes e provavelmente estou jogando algum jogo compet
 
 ```text
 Swift e desenvolvimento iOS
-Arquitetura e organização de aplicativos Flutter
-APIs, backend e integrações com inteligência artificial
-Git, GitHub e boas práticas de desenvolvimento
+Arquitetura e organizaÃ§Ã£o de aplicativos Flutter
+APIs, backend e integraÃ§Ãµes com inteligÃªncia artificial
+Git, GitHub e boas prÃ¡ticas de desenvolvimento
 ```
 
 ---
 
 <div align="center">
 
-## Estatísticas
+## EstatÃ­sticas
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=JoaoSantos4&show_icons=true&theme=github_dark&title_color=58A6FF&icon_color=58A6FF&border_color=30363D" alt="Estatísticas do GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=JoaoSantos4&show_icons=true&theme=github_dark&title_color=58A6FF&icon_color=58A6FF&border_color=30363D" alt="EstatÃ­sticas do GitHub" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoSantos4&layout=compact&theme=github_dark&title_color=58A6FF&border_color=30363D" alt="Linguagens mais usadas" />
 
 <br><br>
 
-<img src="https://streak-stats.demolab.com?user=JoaoSantos4&theme=github-dark-blue&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="Sequência de contribuições" />
+<img src="https://streak-stats.demolab.com?user=JoaoSantos4&theme=github-dark-blue&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="SequÃªncia de contribuiÃ§Ãµes" />
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JoaoSantos4&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" alt="Gráfico de atividade" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=JoaoSantos4&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" alt="GrÃ¡fico de atividade" />
 
 </div>
 
@@ -98,3 +98,4 @@ Git, GitHub e boas práticas de desenvolvimento
 <p align="center">
   <i>Construindo, testando e aprendendo um projeto de cada vez.</i>
 </p>
+
