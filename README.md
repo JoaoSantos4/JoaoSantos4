@@ -2,7 +2,7 @@
 
 # JoÃ£o Paulo Santos
 
-<img src="https://external-preview.redd.it/your-lie-in-april-2171-1220-v0-Itv2g2cnTrHdpezjd2ZcG1iHz3Xulefr2NL9MTmIgqw.jpeg?width=1080&amp;crop=smart&amp;auto=webp&amp;s=c02ea8942f5d1f3785200c3a314601f7fa10fb87" alt="Your Lie in April" width="100%" />
+<img src="./assets/wallpaper.jpg" alt="Wallpaper" width="100%" />
 
 <br>
 
@@ -98,4 +98,5 @@ Git, GitHub e boas prÃ¡ticas de desenvolvimento
 <p align="center">
   <i>Construindo, testando e aprendendo um projeto de cada vez.</i>
 </p>
+
 
